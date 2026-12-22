@@ -1,0 +1,53 @@
+# Publishes this repo to https://sansword.io via GitHub Pages.
+#
+# Everything in the repo is published EXCEPT the paths excluded below, so
+# notes can live in the repo without appearing on the site. The repo itself
+# is public, so excluded files are still readable on github.com.
+#
+# Excluded:
+#   .git*, .github/  git and CI metadata
+#   *.md             notes and READMEs (pages.md, todo.md, ...); no page loads a .md file
+#   _notes/          free-form notes folder
+#
+# No Jekyll step: files are served exactly as committed.
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build site (copy repo minus excluded paths)
+        run: |
+          rsync -a \
+            --exclude='.git*' \
+            --exclude='.github/' \
+            --exclude='*.md' \
+            --exclude='_notes/' \
+            --exclude='_site/' \
+            ./ _site/
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - id: deployment
+        uses: actions/deploy-pages@v4
