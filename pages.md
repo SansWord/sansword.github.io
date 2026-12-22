@@ -68,7 +68,7 @@ All URLs are `https://sansword.io/<path>`.
 | `posts/cayley_formula_interactive.html` / `_zh_TW.html` | Cayley's Formula — Interactive Prüfer Sequence | 2026-09-19 |
 | `posts/claude_code_low-priority-command.html` | /low-priority — Claude Code 指令速覽 | 2026-09-02 |
 
-Not yet committed: `sans_blog/landing.html`, `sans_blog/leaderboard-guide/`.
+Not yet committed: `sans_blog/leaderboard-guide/`.
 
 ### Older projects (before 2025)
 
