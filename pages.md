@@ -14,7 +14,7 @@ Still open:
 2. **Stale text:** the `resume` repo description still says "hosted at https://sansword.github.io/resume/".
 3. `sansword.tw` (Gandi, expires 2027-03-28) no longer hosts anything from GitHub Pages.
 
-## 1. Separate repos with Pages (17)
+## 1. Separate repos with Pages (18)
 
 | URL | Repo | Title | Updated | Status | Source |
 |---|---|---|---|---|---|
@@ -27,6 +27,7 @@ Still open:
 | https://sansword.io/sans_geometry/ | `sans_geometry` | Heliocentric vs Geocentric Orbit Simulator | 2026-09-11 | 200 | main, legacy |
 | https://sansword.io/sans_cube/ | `sans_cube` | SansBlueCube (Bluetooth Rubik's cube) | 2026-05-01 | 200 | main, workflow |
 | https://sansword.io/cut_sh/ | `cut_sh` | Building cut.sh with Claude | 2026-03-24 | 200 | main, legacy |
+| https://sansword.io/nccu_fhl_home_2015/ | `nccu_fhl_home_2015` | 政大信望愛之家變賣爭議 - 說明會逐字稿 (coming soon) | 2026-12-22 | 200 | main, legacy |
 | https://sansword.io/mastermind/ | `mastermind` | Mastermind game with AI | 2026-12-22 | 200 | main, legacy |
 | https://sansword.io/visualize_sort/ | `visualize_sort` | Sort Visualization | 2021-10-14 | 200 | master, legacy |
 | https://sansword.io/pixel_table/ | `pixel_table` (fork) | 圖片轉像素圖(表格版) | 2021-08-27 | 200 | master, legacy |
@@ -73,7 +74,6 @@ All URLs are `https://sansword.io/<path>`.
 | Path | Title | Updated |
 |---|---|---|
 | `sansword_ishin/` | 文楷、以馨結婚網站 (wedding site) | moved 2026-12-22, content 2014 |
-| `nccu_fhl/` | "hello world" placeholder | 2024-10-12 |
 | `mastermind/` | Mastermind game (unreachable: the `mastermind` repo wins at `/mastermind/`) | 2023-03-03 |
 | `p5snake/` | Auto Undead Snake using P5.js | 2021-03-07 |
 | `p5snakeplay/` | Auto Undead Snake using P5.js (playable) | 2021-03-07 |
