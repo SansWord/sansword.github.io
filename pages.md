@@ -81,7 +81,6 @@ Not yet committed: `sans_blog/landing.html`, `sans_blog/leaderboard-guide/`.
 | `p5snakeplay/` | Auto Undead Snake using P5.js (playable) | 2021-03-07 |
 | `2020_birtyday_luck_rank/` | 2020年日本生日運勢排行榜 | 2019-12-02 |
 | `history/` | (blank page with an image) | 2018-10-25 |
-| `vote_v2.html` | 投票用白板 | 2016-10-10 |
 | `goat_mug_query/` | Mug shipping calculator (untitled) | 2016-02-18 |
 | `phoebe/` | 輔大政大聯合詩班練習須知檔案區 | 2015-11-20 |
 | `historyPolyFill/` | History API polyfill test (untitled) | 2015-08-04 |
