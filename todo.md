@@ -8,7 +8,7 @@ Plan for hosting multiple pages under sansword.io with a home page that lists th
 - [x] Replaced hardcoded `sansword.github.io` URLs with `sansword.io` (#5)
 - [x] Moved the wedding site to `sansword_ishin/`, root is a placeholder (#6)
 - [x] mastermind served at `sansword.io/mastermind/`, brainless root forwards to `demo/`, HTTPS enforced on all 15 project sites (2026-12-22)
-- [x] Step 1 cleanup (#7): Pages deploys via GitHub Actions (`.github/workflows/pages.yml`) excluding `*.md` and `_notes/`; non-page files moved into `files/` (2026-12-22)
+- [x] Step 1 cleanup (#7): Pages deploys via GitHub Actions (`.github/workflows/pages.yml`) excluding `*.md`, `*.py` and `_notes/`; non-page files moved into `files/` (2026-12-22)
 
 ## Step 1 follow-up: review `files/`
 
