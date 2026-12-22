@@ -7,6 +7,7 @@
 # Excluded:
 #   .git*, .github/  git and CI metadata
 #   *.md             notes and READMEs (pages.md, todo.md, ...); no page loads a .md file
+#   *.py             build/helper scripts (stamp.py, align.py, ...); no page loads a .py file
 #   _notes/          free-form notes folder
 #
 # No Jekyll step: files are served exactly as committed.
@@ -41,6 +42,7 @@ jobs:
             --exclude='.git*' \
             --exclude='.github/' \
             --exclude='*.md' \
+            --exclude='*.py' \
             --exclude='_notes/' \
             --exclude='_site/' \
             ./ _site/
